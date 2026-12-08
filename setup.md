@@ -146,3 +146,17 @@ public class ConnectionTest {
     }
 }
 ```
+## Java compile test
+```xml
+<plugins>
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>exec-maven-plugin</artifactId>
+        <version>3.7.0</version>
+        <configuration>
+          <mainClass>com.example.TestDataBase</mainClass>
+        </configuration>
+      </plugin>
+    </plugins>
+```
+### <mainClass>com.example.TestDataBase</mainClass> You need to 

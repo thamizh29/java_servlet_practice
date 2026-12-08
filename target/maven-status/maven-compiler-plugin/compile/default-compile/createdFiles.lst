@@ -1,2 +1,5 @@
+com\example\servlet\HelloWorldServlet.class
+com\example\students\StudentServlet.class
+Test.class
 com\example\config\DBconnection.class
 com\example\TestDataBase.class
